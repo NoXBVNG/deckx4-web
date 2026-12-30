@@ -33,6 +33,7 @@ f.onsubmit = async e => {
   try {
     const r = await fetch(LISTA, { method: 'POST', headers: { 'content-type': 'text/plain' },
       body: JSON.stringify({ correo: f.correo.value, aparato: f.aparato.value, mesa: f.mesa.checked, acepto: true, web: f.web.value, idioma: di('es', 'en'), zona: Intl.DateTimeFormat().resolvedOptions().timeZone }) });
+    if (r.status === 429) { aviso.textContent = di('Demasiados intentos desde esta conexión. Prueba dentro de una hora.', 'Too many tries from this connection. Try again in an hour.'); b.disabled = false; return; }
     if (!r.ok) throw 0;
     f.reset();
     aviso.textContent = di('Apuntado. Te escribimos cuando salga.', "You're in. We'll email you when it's out.");
