@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://deckx4.compaystudios.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deck X4: pincha sin portátil</title>
+<meta name="description" content="App para pinchar en tu tablet o móvil con tu pendrive de rekordbox. Con mesa o con el dedo. Apúntate y te avisamos cuando salga.">
+<meta property="og:title" content="Deck X4: pincha sin portátil"><meta property="og:description" content="Tu tablet, tu mesa y tu pendrive. Apúntate y te avisamos cuando salga."><meta property="og:type" content="website"><meta property="og:url" content="https://deckx4.com/"><meta property="og:image" content="https://deckx4.com/portada.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://deckx4.com/">
+<meta name="theme-color" content="#FD7504">
+<link rel="icon" href="icono.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icono.png">
+<link rel="preload" href="RobotoCondensed-Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="estilo.css"></head>
+<body>
+<header class="band hero">
+  <svg class="disco" viewBox="0 0 512 512" aria-hidden="true"><path d="M95.64,403.63A184,184 0 0,1 355.55,143.73L313.04,186.23A124,124 0 0,0 138.14,361.13ZM146.65,352.62A112,112 0 0,1 304.53,194.74L260.37,238.9A50,50 0 0,0 190.82,308.46ZM156.45,368.27A184,184 0 0,0 416.36,108.37L373.86,150.87A124,124 0 0,1 198.96,325.77ZM207.47,317.26A112,112 0 0,0 365.35,159.38L321.18,203.54A50,50 0 0,1 251.63,273.1Z"/></svg>
+  <nav><a class="marca" href="#"><img src="icono.svg" alt="" width="40" height="40">Deck X4</a><button id="idioma" type="button" lang="en">English</button></nav>
+  <div class="dos">
+    <div class="dice">
+      <h1 data-en="DJ without the laptop.">Pincha sin portátil.</h1>
+      <p class="entrada" data-en="Your tablet, your controller and your USB drive. Your playlists, your cues, and the next track in your headphones.">Tu tablet, tu mesa y tu pendrive. Con tus listas, tus cues y la siguiente canción en los cascos.</p>
+    </div>
+    <div id="demo"></div>
+      <form id="lista" novalidate>
+        <label for="correo" data-en="Your email">Tu correo</label>
+        <input id="correo" name="correo" type="email" autocomplete="email" inputmode="email" maxlength="254" required>
+        <fieldset><legend data-en="What will you use it on?">¿Dónde la vas a usar?</legend>
+          <label class="op"><input type="radio" name="aparato" value="android" checked>Android</label>
+          <label class="op"><input type="radio" name="aparato" value="apple"><span data-en="iPhone or iPad">iPhone o iPad</span></label>
+        </fieldset>
+        <label class="caja"><input type="checkbox" name="mesa" id="mesa"><span data-en="I have a DDJ-FLX4">Tengo una DDJ-FLX4</span></label>
+        <label class="caja"><input type="checkbox" name="acepto" id="acepto" required><span data-en="Email me about the launch of Deck X4. &lt;a href='privacidad.html'&gt;Privacy&lt;/a&gt;">Quiero recibir correos sobre el lanzamiento de Deck X4. <a href="privacidad.html">Privacidad</a></span></label>
+        <p class="trampa" aria-hidden="true"><label>Web<input name="web" tabindex="-1" autocomplete="off"></label></p>
+        <button data-en="Join the list">Avísame cuando salga</button>
+        <p id="aviso" role="status" aria-live="polite"></p>
+      </form>
+  </div>
+</header>
+<main>
+<section class="band oscuro"><h2 data-en="Plug in and play">Enchufas y suena</h2>
+  <ol class="tres">
+    <li><h3 data-en="Connect your USB drive">Conecta tu pendrive</h3><p data-en="The one you already export from rekordbox. Playlists, hot cues and beat grids are there.">El que ya exportas desde rekordbox. Salen tus listas, tus hot cues y tus rejillas.</p></li>
+    <li><h3 data-en="Connect the controller">Conecta la mesa</h3><p data-en="The DDJ-FLX4 works over USB: jog wheels, pads, mixer and lights. No controller? Use your fingers.">La DDJ-FLX4 va por USB: platos, pads, mezclador y luces. ¿Sin mesa? Con el dedo.</p></li>
+    <li><h3 data-en="Mix">Mezcla</h3><p data-en="No account and no internet needed. Your music stays on your device.">Sin cuenta y sin internet. Tu música no sale de tu aparato.</p></li>
+  </ol></section>
+<section class="cascos"><div class="band gente"><h2 data-en="They hear the mix">La gente oye la mezcla</h2><p data-en="The main sound comes out of the controller, to the speakers.">El sonido principal sale por la mesa, a los altavoces.</p><div class="onda" data-n="1"></div></div>
+  <div class="band tu"><h2 data-en="You hear what's next">Tú oyes la siguiente</h2><p data-en="Get the next track ready in the DDJ-FLX4 headphone output.">Prepara la próxima canción en la salida de cascos de la DDJ-FLX4.</p><div class="onda" data-n="2"></div></div></section>
+<section class="band remix"><h2 data-en="And then there's REMIX">Y luego está el REMIX</h2>
+  <p class="entrada" data-en="Three effect stations on your screen. Turn the wheel, build the tension and let go on the drop.">Tres estaciones de efectos en tu pantalla. Gira la rueda, sube la tensión y suelta en el drop.</p>
+  <div class="tres">
+    <figure><img src="remix0.webp" width="1206" height="590" loading="lazy" alt="DISC / DISCO"><figcaption><b data-en="DISC">DISCO</b><span data-en="One big wheel for build-ups and drops, plus lows, mids and highs.">Una rueda grande para subidas y bajadas, y graves, medios y agudos.</span></figcaption></figure>
+    <figure><img src="remix1.webp" width="1206" height="590" loading="lazy" alt="BANDS / BANDAS"><figcaption><b data-en="BANDS">BANDAS</b><span data-en="Three levers and four pads. Load your own voices and sirens.">Tres palancas y cuatro pads. Carga tus propias voces y sirenas.</span></figcaption></figure>
+    <figure><img src="remix2.webp" width="1206" height="590" loading="lazy" alt="BEAT / RITMO"><figcaption><b data-en="BEAT">RITMO</b><span data-en="Two wheels: rolls and drums on the left, effects on the right.">Dos ruedas: redobles y batería a la izquierda, efectos a la derecha.</span></figcaption></figure>
+  </div></section>
+<section class="band oscuro"><h2 data-en="What's inside">Lo que lleva dentro</h2>
+  <ul class="lleva">
+    <li><b>14 + 6</b><span data-en="14 beat effects and 6 colour effects">14 efectos de ritmo y 6 de color</span></li>
+    <li><b>Sync</b><span data-en="Sync, loops, hot cues, beat jump and key shift">Sync, loops, hot cues, saltos y cambio de tono</span></li>
+    <li><b data-en="Waveforms">Ondas</b><span data-en="Colour waveforms with bars and track sections">A color, con compases y partes de la canción</span></li>
+    <li><b data-en="What next?">¿Y ahora?</b><span data-en="Suggests tracks that match in tempo and key">Te sugiere canciones que pegan por velocidad y tono</span></li>
+    <li><b data-en="Memory">Memoria</b><span data-en="Remembers the mixes that worked">Recuerda las mezclas que funcionaron</span></li>
+    <li><b data-en="Record">Graba</b><span data-en="Save your set and listen back">Guarda tu sesión y escúchala después</span></li>
+  </ul></section>
+<section class="band hueso"><h2 data-en="Questions">Preguntas</h2><div class="faq">
+  <details open><summary data-en="When is it out?">¿Cuándo sale?</summary><p data-en="Android first. There is no date yet: join the list and we'll email you.">Primero en Android. Aún no hay fecha: apúntate y te escribimos.</p></details>
+  <details><summary data-en="Which devices does it work on?">¿En qué aparatos funciona?</summary><p data-en="Android 9 or later, best on a tablet. Recording needs Android 10. We're preparing the iPhone and iPad version.">En Android 9 o posterior, mejor en tablet. Para grabar hace falta Android 10. Estamos preparando la versión de iPhone y iPad.</p></details>
+  <details><summary data-en="Does my controller work?">¿Funciona mi mesa?</summary><p data-en="Right now the DDJ-FLX4 is the only one we've tested. Without a controller, everything is on screen.">Por ahora solo hemos probado la DDJ-FLX4. Sin mesa, lo tienes todo en la pantalla.</p></details>
+  <details><summary data-en="Can I use streaming music?">¿Puedo usar música en streaming?</summary><p data-en="No. It uses your own files. Copy-protected tracks don't work.">No. Usa tus propios archivos. Las canciones con protección anticopia no funcionan.</p></details>
+  <details><summary data-en="How much will it cost?">¿Cuánto costará?</summary><p data-en="Downloading it and DJing will be free. Unlimited REMIX, your own sounds and recording will be a Pro version with one payment, no subscription. You can try REMIX for 10 minutes. The list will hear the price first.">Descargarla y pinchar será gratis. El REMIX sin límite, tus propios sonidos y grabar irán en una versión Pro de un solo pago, sin cuotas. El REMIX se puede probar 10 minutos. Los de la lista sabréis el precio primero.</p></details>
+  </div><a class="boton" href="#lista" data-en="Join the list">Apuntarme a la lista</a></section>
+</main>
+<footer class="band"><p data-en="rekordbox, Pioneer DJ and DDJ-FLX4 are trademarks of AlphaTheta Corporation. Deck X4 is independent and is not affiliated with or endorsed by AlphaTheta.">rekordbox, Pioneer DJ y DDJ-FLX4 son marcas de AlphaTheta Corporation. Deck X4 es independiente y no está asociada a AlphaTheta ni respaldada por ella.</p><a href="privacidad.html" data-en="Privacy">Privacidad</a></footer>
+<script src="web.js"></script><script src="demo-ondas.js"></script><script src="demo.js"></script>
+</body></html>
