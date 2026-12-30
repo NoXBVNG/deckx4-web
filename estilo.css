@@ -55,3 +55,10 @@ footer{background:var(--ne);color:#B9AD9C;font-size:15px;display:grid;gap:14px;p
 @media(min-width:960px){.lleva{grid-template-columns:repeat(3,minmax(0,1fr))}.hueso{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1fr);gap:0 56px}.hueso .faq{grid-row:1/3;grid-column:2;max-width:none}.hueso .boton{align-self:start;justify-self:start;margin:0}.hueso{grid-template-rows:auto 1fr}}
 
 .remix{background:var(--na)}.remix .entrada{max-width:34em;margin-bottom:32px}figure{margin:0}figure img{width:100%;height:auto;display:block;border-radius:14px;border:6px solid var(--ne)}figcaption{padding-top:14px}figcaption b{display:block;font-size:28px;margin-bottom:4px}
+
+.redes{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;list-style:none;margin:0;padding:0}
+.redes a{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;color:inherit;font-weight:700}
+.redes svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#siguenos[hidden]{display:none}
+#siguenos p{margin:.75rem 0 0}
+footer .redes{flex-basis:100%;width:100%;margin-bottom:.75rem}
