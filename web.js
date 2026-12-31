@@ -5,6 +5,12 @@ for (const o of document.querySelectorAll('.onda')) {
   const n = +o.dataset.n;
   o.innerHTML = Array.from({ length: 64 }, (_, i) => `<i style="height:${Math.round(14 + 86 * Math.exp(-(i % (n * 4 + 4)) / (n + 1.5)) * (.75 + .25 * Math.sin(i * n)))}%"></i>`).join('');
 }
+// ---------- visitas (Metricool), sin cookies: es lo mismo que hace su código be.js, pero sin cargar programas de fuera ----------
+if (/(^|\.)deckx4\.com$/.test(location.hostname)) {
+  const v = new URLSearchParams({ hash: '5450e80b3ffa7589ec22f551e7ffc9d7', u: location.origin + location.pathname + location.search, bw: innerWidth, bh: innerHeight });
+  if (document.referrer) v.set('ref', document.referrer);
+  new Image().src = 'https://tracker.metricool.com/c3po.jpg?' + v;
+}
 // ---------- idioma ----------
 const textos = [...document.querySelectorAll('[data-en]')].map(e => [e, e.innerHTML, e.dataset.en]);
 let en = false;
